@@ -1,16 +1,19 @@
-## Hi there 👋
+Hi 👋 I'm Vimala S
 
-<!--
-**Vimala-S-AI-DS/Vimala-S-AI-DS** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+🎓 Aspiring Data Analyst / Data Scientist  
+📊 Passionate about working with data to find insights and solve problems
 
-Here are some ideas to get you started:
+🛠 Skills:
+- Python
+- Pandas & NumPy
+- Data Visualization (Matplotlib, Seaborn)
+- SQL (learning)
+- Machine Learning (learning)
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+📌 What I'm doing:
+- Building data analysis projects
+- Practicing Python and data handling
+- Learning machine learning fundamentals
+
+📫 This GitHub contains my learning journey, practice work, and projects
+
